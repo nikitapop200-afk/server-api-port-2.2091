@@ -1,3 +1,5 @@
+# 4.0.2
+- Updated to Geode v6.1.0
 # 4.0.1
 - Updated GitHub link and removed old server and site links
 # 4.0.0
