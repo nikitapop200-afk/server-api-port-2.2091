@@ -35,6 +35,9 @@ struct Server {
     int priority;
 };
 
+// алиас: map с запятыми нельзя передавать прямо в макрос
+using ServerRegistry = ::std::map<int, ::std::pair<::std::string, int>>;
+
 // макрос: (возвращаемый тип, имя, (параметры), (вызов))
 
 /// @brief Gets copy of the server currently in use by ServerAPI
@@ -85,7 +88,7 @@ GEODE_EVENT_EXPORT(::std::string, getBaseUrl, (), ());
 GEODE_EVENT_EXPORT(::std::string, getSecondaryUrl, (), ());
 
 /// @brief Gets a copy the entire registry of servers
-GEODE_EVENT_EXPORT(::std::map<int, ::std::pair<::std::string, int>>, getRegisteredServers, (), ());
+GEODE_EVENT_EXPORT(ServerRegistry, getRegisteredServers, (), ());
 
 } // namespace ServerAPIEvents
 
